@@ -10,8 +10,6 @@ CloudEvents-style envelope before publishing it to a custom Amazon EventBridge b
 
 ## What the sample proves
 
-## What the sample proves
-
 | Scenario | Expected outcome |
 | --- | --- |
 | Valid 1.0.0 event | `ACCEPTED`; executor records one execution |
